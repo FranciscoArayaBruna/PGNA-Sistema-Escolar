@@ -1,0 +1,53 @@
+/* Configuración General */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 40px;
+}
+h1, h3 { text-align: center; color: #2c3e50; }
+
+/* Formulario */
+#form-alumno {
+    background: white; padding: 20px; border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); max-width: 400px; margin: 0 auto 30px auto;
+}
+#form-alumno div { margin-bottom: 15px; }
+label { display: block; margin-bottom: 5px; font-weight: bold; }
+input { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+button[type="submit"] {
+    width: 100%; background-color: #3498db; color: white; padding: 10px;
+    border: none; border-radius: 4px; cursor: pointer; font-size: 16px;
+}
+button[type="submit"]:hover { background-color: #2980b9; }
+
+/* Tabla */
+table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1); min-width: 800px; }
+th, td { padding: 12px 15px; text-align: left; border-bottom: 1px solid #ddd; }
+th { background-color: #2c3e50; color: white; text-transform: uppercase; font-size: 14px; }
+tr:hover { background-color: #f1f1f1; }
+button[onclick*="eliminarFila"] { background-color: #e74c3c; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; }
+button[onclick*="eliminarFila"]:hover { background-color: #c0392b; }
+
+/* Navegación y Otros */
+.nav-tabs { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; }
+.tab-btn { padding: 10px 20px; border: none; background-color: #d1d8e0; cursor: pointer; border-radius: 5px; font-weight: bold; transition: 0.3s; }
+.tab-btn.active { background-color: #3498db; color: white; }
+.tab-btn:hover { background-color: #a5b1c2; }
+.content-section { animation: fadeIn 0.5s; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.input-nota { width: 60px; padding: 5px; text-align: center; border: 1px solid #ddd; border-radius: 4px; }
+.btn-asistencia { background-color: #2ecc71; color: white; border: none; padding: 8px 12px; border-radius: 5px; cursor: pointer; width: 100px; }
+.promedio-celda { font-weight: bold; font-size: 1.1em; }
+#seccion-panel { overflow-x: auto; }
+
+/* Toasts y Colores Dinámicos */
+.toast {
+    position: fixed; top: 20px; right: 20px; padding: 15px 25px;
+    background-color: #333; color: white; border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); display: none; z-index: 9999;
+    font-weight: 500; border-left: 5px solid #3498db; animation: slideIn 0.4s ease-out;
+}
+@keyframes slideIn { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+.nota-roja { color: #e74c3c !important; }
+.nota-azul { color: #2980b9 !important; }
